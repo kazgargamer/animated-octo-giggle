@@ -1,0 +1,12 @@
+-- Placeholder for hardened server-side RPCs.
+-- Do not put privileged service_role keys in the browser.
+-- Production implementation should add RPCs for:
+-- 1) create/claim exam session with assignment + schedule + attempt checks
+-- 2) fetch question payload without answer_key
+-- 3) save answer only while session is active and before ends_at
+-- 4) submit attempt and grade objective questions server-side
+-- 5) publish result only after descriptive questions have been evaluated
+-- 6) pause/resume session with teacher role check and teacher_actions audit record
+--
+-- The frontend starter intentionally does not expose answer_key to student queries.
+-- Implement and test these RPCs before a real examination.
